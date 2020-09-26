@@ -1,0 +1,1 @@
+Welcome to the awesome-wechat-这是第一篇
